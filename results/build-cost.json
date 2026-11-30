@@ -5,8 +5,8 @@
   "source": "build journal (coordinator + all factory build sessions, from session usage checkpoints)",
   "breakdown": [
     { "who": "Research (gh-aw deep dive, deck, audits)", "ai_units": 20460 },
-    { "who": "Coordinator: planning, reviews, merges, deck & journal", "ai_units": 114942 },
-    { "who": "Build and experiment sessions: wrote and ran the factory, plus trials (18 sessions)", "ai_units": 129555 }
+    { "who": "Coordinator: planning, reviews, merges, deck & journal", "ai_units": 114732 },
+    { "who": "Build and experiment sessions: wrote and ran the factory, plus trials (18 sessions)", "ai_units": 129765 }
   ],
   "model": "claude-opus-5.5"
 }
