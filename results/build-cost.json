@@ -1,12 +1,12 @@
 {
-  "ai_units": 266076,
-  "usd": 2661,
-  "as_of": "2026-12-14",
+  "ai_units": 266469,
+  "usd": 2665,
+  "as_of": "2026-12-21",
   "source": "build journal (coordinator + all factory build sessions, from session usage checkpoints)",
   "breakdown": [
     { "who": "Research (gh-aw deep dive, deck, audits)", "ai_units": 20460 },
-    { "who": "Coordinator: planning, reviews, merges, deck & journal", "ai_units": 115206 },
-    { "who": "Build and experiment sessions: wrote and ran the factory, plus trials (18 sessions)", "ai_units": 130410 }
+    { "who": "Coordinator: planning, reviews, merges, deck & journal", "ai_units": 115379 },
+    { "who": "Build and experiment sessions: wrote and ran the factory, plus trials (18 sessions)", "ai_units": 130630 }
   ],
   "model": "claude-opus-5.5"
 }
